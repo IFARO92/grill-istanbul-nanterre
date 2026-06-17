@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grill-istanbul-nanterre.powersite.club/sitemap.xml
